@@ -531,8 +531,8 @@ TSVD is a hard cutoff (indicator function); Tikhonov is a soft cutoff (smooth fi
 
 Placing this section alongside earlier notes:
 
-- [Linear Algebra Parts 0–2](https://r1skers.github.io/en/notes/笔记-线性代数2-正则化与稳定反演/) — the full "singular matrix → SVD → regularization" arc;
-- [Computational Science Parts 8–10](https://r1skers.github.io/en/notes/笔记-计算科学与高可靠系统设计8-正则化、先验与稳定反演/) — Tikhonov + priors + smoothness numerics.
+- [Linear Algebra Part 8](/notes/math/linear-algebra/note-la-8-conditioning-stability-regularization/) (Chinese) — the full "singular matrix → SVD → regularization" arc;
+- [Computational Science Parts 8–10](/en/notes/systems/computational-science/note-csys-8-regularization-prior/) — Tikhonov + priors + smoothness numerics.
 
 **Those are all special cases of the spectral theorem + filter analysis here.** The linear algebra version uses finite-dimensional matrix SVD; §6–§7 here is its parent in infinite-dimensional Hilbert space. The translation from engineering intuition ("small singular values amplify noise; we should push back") to a pure spectral fact ("$0$ is an accumulation point of a compact operator's spectrum, and the filter $\sigma / (\sigma^2 + \alpha)$ drives down to zero near it") is what this note completes.
 

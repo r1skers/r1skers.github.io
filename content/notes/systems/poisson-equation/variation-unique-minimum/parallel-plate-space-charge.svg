@@ -54,7 +54,7 @@
 
   <rect x="10" y="10" width="700" height="432" rx="20" fill="url(#bg)" stroke="#f1d6c7"/>
   <text x="36" y="48" class="title">两板接地、板间有均匀空间电荷</text>
-  <text x="36" y="74" class="sub">L = 1 mm，ε<tspan baseline-shift="sub" font-size="10">d</tspan> = 1.0×10⁻¹⁰ F/m，ρ = 8 mC/m³；板面很大，忽略边缘效应</text>
+  <text x="36" y="74" class="sub">L = 1 mm，ε<tspan font-size="10" dy="3">d</tspan><tspan dy="-3"> = 1.0×10⁻¹⁰ F/m，ρ = 8 mC/m³；板面很大，忽略边缘效应</tspan></text>
 
   <!-- Plates and the charged dielectric between them -->
   <text x="153" y="98" class="label" text-anchor="middle">接地 0 V</text>

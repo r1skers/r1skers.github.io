@@ -19,7 +19,7 @@ aliases:
 
 # 机器学习 / 生成模型：VAE 的最小复现
 
-上一篇：[VAE：基本思想与 ELBO 推导](/notes/笔记-机器学习-生成模型-vae基本思想与elbo推导/)
+上一篇：[VAE：基本思想与 ELBO 推导](/notes/ml/generative-models/note-ml-gen-1-vae-elbo/)
 
 论文链接：[Auto-Encoding Variational Bayes](https://arxiv.org/abs/1312.6114)
 

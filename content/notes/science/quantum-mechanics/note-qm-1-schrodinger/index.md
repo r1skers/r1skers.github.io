@@ -23,6 +23,7 @@ aliases:
 
 ### 2. 为什么推导中常使用复指数形式（含虚数项）？
 
+<a id="free-electron-dispersion"></a>
 本节目标是得到自由电子色散关系 $E=\frac{p^2}{2m}$。由德布罗意关系可写为：  
 
 $$E=\hbar \omega = \frac{(\hbar k)^2}{2m}$$
@@ -203,6 +204,8 @@ $$\frac{1}{\psi(x)} \left[ -\frac{\hbar^2}{2m} \frac{d^2 \psi(x)}{dx^2} \right] 
 $$\frac{\hat{H}\psi(x)}{\psi(x)}=\frac{i\hbar}{f(t)}\frac{df(t)}{dt}$$
 
 等号左侧仅与空间有关，右侧仅与时间有关，因此它们都必须等于常数 $E$。  
+
+<a id="time-independent-schrodinger-equation"></a>
 
 ## 定态薛定谔方程
 

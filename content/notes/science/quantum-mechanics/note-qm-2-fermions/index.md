@@ -37,7 +37,7 @@ $$
 
 ## 从概率密度到量子态
 
-在 [Part 1（定态薛定谔方程）](../笔记-量子力学1-薛定谔公式/#time-independent-schrodinger-equation) 中我们得到  
+在 [Part 1（定态薛定谔方程）](/notes/science/quantum-mechanics/note-qm-1-schrodinger/#time-independent-schrodinger-equation) 中我们得到  
 $$\hat H\psi=E\psi$$
 这就是“态”的来源：给定势能 $V(x)$ 和边界条件，只允许特定解 $\psi_n(x)$，每个解对应一个能量本征态。  
 
@@ -158,7 +158,7 @@ $$
 $$
 dN=2\cdot\frac{4\pi k^2 \mathrm{d}k}{(2\pi/L)^3}=\frac{V}{\pi^2}k^2 \mathrm{d}k
 $$
-其中 $V=L^3$。结合 [自由电子色散](../笔记-量子力学1-薛定谔公式/#free-electron-dispersion)
+其中 $V=L^3$。结合 [自由电子色散](/notes/science/quantum-mechanics/note-qm-1-schrodinger/#free-electron-dispersion)
 $$
 E=\frac{\hbar^2k^2}{2m},
 $$

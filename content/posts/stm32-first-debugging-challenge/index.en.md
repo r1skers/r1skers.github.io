@@ -174,7 +174,7 @@ HAL_GPIO_WritePin(GPIOA, LED_R_Pin|LED_G_Pin|LED_B_Pin, GPIO_PIN_RESET);
     photo
   </summary>
   
-  <br> <img src="active-low-led-default.jpg" alt="LED sanity check" width="100%" height="auto">
+  <br> <img src="/posts/stm32-first-debugging-challenge/active-low-led-default.jpg" alt="LED sanity check" width="100%" height="auto">
 </details>
 
 The LEDs behaved correctly, which meant the board-level basics were still fine.
@@ -186,7 +186,7 @@ The LEDs behaved correctly, which meant the board-level basics were still fine.
     Schematic Diagram
   </summary>
   
-  <br> <img src="stm32f103c8-usart-board-back.png" alt="Schematic Diagram" width="100%" height="auto">
+  <br> <img src="/posts/stm32-first-debugging-challenge/stm32f103c8-usart-board-back.png" alt="Schematic Diagram" width="100%" height="auto">
 </details>
 
 <details>
@@ -194,7 +194,7 @@ The LEDs behaved correctly, which meant the board-level basics were still fine.
     photo
   </summary>
   
-  <br> <img src="wiring-following-schematic.jpg" alt="Wiring photo" width="100%" height="auto">
+  <br> <img src="/posts/stm32-first-debugging-challenge/wiring-following-schematic.jpg" alt="Wiring photo" width="100%" height="auto">
 </details>
 
 My reasoning at that moment was still:
@@ -216,7 +216,7 @@ I switched to a dedicated USB-to-TTL cable and rewired PA2 (TX) and PA3 (RX) pro
     photo
   </summary>
   
-  <br> <img src="port-monitor.png" alt="Port monitor" width="100%" height="auto">
+  <br> <img src="/posts/stm32-first-debugging-challenge/port-monitor.png" alt="Port monitor" width="100%" height="auto">
 </details>
 
 # Conclusion

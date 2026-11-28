@@ -15,7 +15,7 @@ aliases:
 
 # Machine Learning / Generative Models: A Minimal VAE Reproduction
 
-Previous note: [The Basic Idea of VAE and the ELBO](/en/notes/笔记-机器学习-生成模型-vae基本思想与elbo推导/)
+Previous note: [The Basic Idea of VAE and the ELBO](/en/notes/ml/generative-models/note-ml-gen-1-vae-elbo/)
 
 Paper: [Auto-Encoding Variational Bayes](https://arxiv.org/abs/1312.6114)
 

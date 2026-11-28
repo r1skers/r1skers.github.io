@@ -533,8 +533,8 @@ TSVD 是硬截断（指示函数），Tikhonov 是软截断（光滑滤子）。
 
 把这一节摆在你之前做过的几篇笔记旁边：
 
-- [线性代数 Part 0–2](https://r1skers.github.io/notes/笔记-线性代数2-正则化与稳定反演/) 里"奇异矩阵 → SVD → 正则化"的全过程；
-- [计算科学与高可靠系统设计 Part 8–10](https://r1skers.github.io/notes/笔记-计算科学与高可靠系统设计8-正则化、先验与稳定反演/) 里 Tikhonov + 先验 + 光滑项的实际数值实验。
+- [线性代数 Part 8](/notes/math/linear-algebra/note-la-8-conditioning-stability-regularization/) 里"奇异矩阵 → SVD → 正则化"的全过程；
+- [计算科学与高可靠系统设计 Part 8–10](/notes/systems/computational-science/note-csys-8-regularization-prior/) 里 Tikhonov + 先验 + 光滑项的实际数值实验。
 
 **都是这一节谱定理 + 滤子分析的特例**。线性代数版本用的是有限维矩阵 SVD；这里 §6–§7 是它在无穷维 Hilbert 空间上的母体。从工程直觉（"小奇异值放大噪声，要压一下"）到纯谱事实（"$0$ 是紧算子谱的聚点，滤子 $\sigma/(\sigma^2+\alpha)$ 在这附近驱零"），中间的转换全部在本篇里完成了。
 

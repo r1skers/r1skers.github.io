@@ -22,7 +22,7 @@ aliases:
 
 论文链接：[Auto-Encoding Variational Bayes](https://arxiv.org/abs/1312.6114)
 
-这一篇是 VAE 学习笔记的上篇，主要处理论文直觉和 ELBO 推导。下篇会把这些公式落到一个最小 PyTorch 复现里：[VAE：最小复现](/notes/笔记-机器学习-生成模型-vae最小复现/)。
+这一篇是 VAE 学习笔记的上篇，主要处理论文直觉和 ELBO 推导。下篇会把这些公式落到一个最小 PyTorch 复现里：[VAE：最小复现](/notes/ml/generative-models/note-ml-gen-2-vae-minimal/)。
 
 # Abstract
 
@@ -335,4 +335,4 @@ Algorithm 1 可以理解成下面的训练循环：
 
 论文中 2.4 进一步讨论了重参数化技巧的适用范围。高斯分布只是最常见的例子；对于 inverse CDF 可求的分布、location-scale family，以及可以由其他随机变量组合得到的分布，也可以构造类似的 $g_{\phi}(\epsilon,x)$。因此，reparameterization trick 的核心是能否把采样过程改写成固定噪声经过可微变换。
 
-下一篇：[生成模型 Part 1-2：Variational Autoencoder 的最小复现](/notes/笔记-生成模型1-2-vae最小复现/)。
+下一篇：[生成模型 Part 1-2：Variational Autoencoder 的最小复现](/notes/ml/generative-models/note-ml-gen-2-vae-minimal/)。

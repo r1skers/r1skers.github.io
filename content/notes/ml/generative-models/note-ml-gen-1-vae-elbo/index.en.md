@@ -20,7 +20,7 @@ aliases:
 
 Paper: [Auto-Encoding Variational Bayes](https://arxiv.org/abs/1312.6114)
 
-This is the first note in the VAE study series. It focuses on the paper intuition and the ELBO derivation. The next note turns these formulas into a minimal PyTorch reproduction: [Generative Models Part 1-2: A Minimal Variational Autoencoder Reproduction](/en/notes/笔记-生成模型1-2-variationalautoencoder的最小复现/).
+This is the first note in the VAE study series. It focuses on the paper intuition and the ELBO derivation. The next note turns these formulas into a minimal PyTorch reproduction: [Generative Models Part 1-2: A Minimal Variational Autoencoder Reproduction](/en/notes/ml/generative-models/note-ml-gen-2-vae-minimal/).
 
 # Abstract
 
@@ -307,4 +307,4 @@ After training, we obtain:
 
 Section 2.4 further discusses the scope of the reparameterization trick. Gaussian distributions are only the most common example. Similar transformations can be constructed for distributions with tractable inverse CDFs, location-scale families, and distributions that can be composed from other random variables. Therefore, the core of the reparameterization trick is not that the latent variable must be Gaussian, but whether the sampling process can be rewritten as fixed noise passed through a differentiable transformation.
 
-Next note: [Generative Models Part 1-2: A Minimal Variational Autoencoder Reproduction](/en/notes/笔记-生成模型1-2-variationalautoencoder的最小复现/).
+Next note: [Generative Models Part 1-2: A Minimal Variational Autoencoder Reproduction](/en/notes/ml/generative-models/note-ml-gen-2-vae-minimal/).

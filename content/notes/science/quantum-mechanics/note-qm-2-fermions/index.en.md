@@ -37,7 +37,7 @@ Quantum mechanics provides not a map of trajectories, but a probabilistic struct
 
 ## From Probability Density to Quantum States
 
-In [Part 1 (the time-independent Schrodinger equation)](../笔记-量子力学1-薛定谔公式/#time-independent-schrodinger-equation), we obtained
+In [Part 1 (the time-independent Schrodinger equation)](/en/notes/science/quantum-mechanics/note-qm-1-schrodinger/#time-independent-schrodinger-equation), we obtained
 
 $$\hat H\psi=E\psi$$
 This is where states come from: for a given potential $V(x)$ and boundary conditions, only specific solutions $\psi_n(x)$ are allowed, each corresponding to an energy eigenstate.
@@ -51,7 +51,7 @@ So "electron distribution" means which eigenstates are occupied. $\rho(\mathbf r
 
 ### Pauli Exclusion Sketch
 
-![Pauli occupancy sketch: each horizontal line is an allowed level, and arrows show spin occupancy](/notes/笔记-量子力学2-费米子/pauli-occupancy.svg)
+![Pauli occupancy sketch: each horizontal line is an allowed level, and arrows show spin occupancy](pauli-occupancy.svg)
 
 Each horizontal line is an allowed energy eigenstate. One arrow means single occupancy; opposite arrows mean full occupancy. Pauli exclusion forbids two electrons with the same spin in the same state.
 
@@ -68,7 +68,7 @@ where $u_{\mathbf k}(\mathbf r+\mathbf R)=u_{\mathbf k}(\mathbf r)$. This bridge
 
 Bloch theorem sketch (periodic potential + Bloch-like wave)
 
-![Bloch theorem sketch: gray is the periodic potential, red dashed is the periodic envelope, and blue is the real part of the wave function](/notes/笔记-量子力学2-费米子/Bloch_theory.svg)
+![Bloch theorem sketch: gray is the periodic potential, red dashed is the periodic envelope, and blue is the real part of the wave function](Bloch_theory.svg)
 
 
 ### Phase Change Under Lattice Translation
@@ -98,18 +98,18 @@ At Brillouin-zone boundaries, the periodic potential mixes states differing by a
 
 Direct-gap semiconductor: E-k diagram
 
-![Direct-gap E-k diagram: the conduction-band minimum and valence-band maximum occur at the same k point](/notes/笔记-量子力学2-费米子/直接带隙半导体色散关系.svg)
+![Direct-gap E-k diagram: the conduction-band minimum and valence-band maximum occur at the same k point](直接带隙半导体色散关系.svg)
 
 Band formation from 2s/2p levels (schematic)
 
-![Band formation schematic: as atomic spacing decreases, discrete levels broaden into bands, and the shaded region marks the forbidden gap](/notes/笔记-量子力学2-费米子/不同轨道间的电子分布范围.svg)
+![Band formation schematic: as atomic spacing decreases, discrete levels broaden into bands, and the shaded region marks the forbidden gap](不同轨道间的电子分布范围.svg)
 
 
 ## Semiconductor (Band Diagram)
 
 Semiconductor band diagram (Ec, Ev, Eg)
 
-![Semiconductor band diagram](/notes/笔记-量子力学2-费米子/半导体能带示意图.svg)
+![Semiconductor band diagram](半导体能带示意图.svg)
 
 Once we have the band picture, the next step is not just to inspect shapes but to quantify carrier dynamics near band edges, which leads to effective mass.
 
@@ -169,7 +169,7 @@ The number of states in a 3D shell $[k,k+dk]$ (including spin factor 2) is
 $$
 dN=2\cdot\frac{4\pi k^2 \mathrm{d}k}{(2\pi/L)^3}=\frac{V}{\pi^2}k^2 \mathrm{d}k
 $$
-where $V=L^3$. Combining this with [free-electron dispersion](../笔记-量子力学1-薛定谔公式/#free-electron-dispersion)
+where $V=L^3$. Combining this with [free-electron dispersion](/en/notes/science/quantum-mechanics/note-qm-1-schrodinger/#free-electron-dispersion)
 $$
 E=\frac{\hbar^2k^2}{2m},
 $$
@@ -190,7 +190,7 @@ $$
 
 DOS vs Energy (schematic)
 
-![DOS-energy schematic: Ec is the conduction-band edge, Ev is the valence-band edge, Eg is the band gap, and DOS is zero in the gap](/notes/笔记-量子力学2-费米子/D-E图.svg)
+![DOS-energy schematic: Ec is the conduction-band edge, Ev is the valence-band edge, Eg is the band gap, and DOS is zero in the gap](D-E图.svg)
 
 So far we have counted available states ("how many seats"), but not occupancy ("who sits where"). Occupancy is provided by the Fermi-Dirac distribution.
 
@@ -211,7 +211,7 @@ This is the ideal step defining the Fermi surface.
 
 f(E) at T = 0 K (step)
 
-![Fermi-Dirac distribution at T=0K: f=1 below EF and f=0 above EF](/notes/笔记-量子力学2-费米子/0K下的费米狄拉克分布.svg)
+![Fermi-Dirac distribution at T=0K: f=1 below EF and f=0 above EF](0K下的费米狄拉克分布.svg)
 
 
 ### T > 0 K (Thermal Smearing)
@@ -224,7 +224,7 @@ For $E\gg E_F$, $f\to0$; for $E\ll E_F$, $f\to1$; and $f(E_F)=1/2$.
 
 f(E) at T > 0 K (thermal smearing)
 
-![Fermi-Dirac distribution at T>0K: the transition is smeared over a few kBT around EF](/notes/笔记-量子力学2-费米子/T大于0K下的费米狄拉克分布.svg)
+![Fermi-Dirac distribution at T>0K: the transition is smeared over a few kBT around EF](T大于0K下的费米狄拉克分布.svg)
 
 Now we have both keys: $g(E)$ for state availability and $f(E)$ for occupation probability. The natural next step is to multiply and integrate them to obtain total electron density.
 
@@ -281,7 +281,7 @@ This explicitly shows the strong temperature dependence of carrier density.
 
 D(E), f(E), and n(E)=D(E)f(E)
 
-![Electron density at T>0K](/notes/笔记-量子力学2-费米子/T大于0K下的电子密度.svg)
+![Electron density at T>0K](T大于0K下的电子密度.svg)
 
 
 ### Doping and Charge Neutrality (Semiconductors)
@@ -344,7 +344,7 @@ A hole can be viewed as an effective positive carrier created by a missing valen
 
 Hole Formation Sketch
 
-![Hole formation sketch: before excitation the valence band is filled; after excitation an electron enters the conduction band and leaves a hole](/notes/笔记-量子力学2-费米子/hole-formation.svg)
+![Hole formation sketch: before excitation the valence band is filled; after excitation an electron enters the conduction band and leaves a hole](hole-formation.svg)
 
 The explicit steady-state drift-current expression (including both electrons and holes) is presented in the next section.
 

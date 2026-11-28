@@ -18,7 +18,7 @@ aliases:
 
 # 机器学习 / 生成模型：CNN-VAE，从 MLP 到卷积结构
 
-上一篇：[VAE：最小复现](/notes/笔记-机器学习-生成模型-vae最小复现/)
+上一篇：[VAE：最小复现](/notes/ml/generative-models/note-ml-gen-2-vae-minimal/)
 
 论文链接：[Auto-Encoding Variational Bayes](https://arxiv.org/abs/1312.6114)
 

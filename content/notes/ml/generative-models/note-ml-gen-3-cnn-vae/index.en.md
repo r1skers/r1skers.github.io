@@ -15,7 +15,7 @@ aliases:
 
 # Machine Learning / Generative Models: CNN-VAE, from MLPs to Convolutional Structure
 
-Previous note: [A Minimal VAE Reproduction](/en/notes/笔记-机器学习-生成模型-vae最小复现/)
+Previous note: [A Minimal VAE Reproduction](/en/notes/ml/generative-models/note-ml-gen-2-vae-minimal/)
 
 Paper: [Auto-Encoding Variational Bayes](https://arxiv.org/abs/1312.6114)
 
