@@ -78,6 +78,10 @@
                 </span>
                 {{- if in (slice "notes" "tools" "posts") $id }}
                 {{- $sectionPages := where site.RegularPages "Section" $id }}
+                {{- if eq (len $sectionPages) 0 }}
+                {{- /* No pages in this language: the section index links to the default-language ones. */}}
+                {{- $sectionPages = where site.Sites.Default.RegularPages "Section" $id }}
+                {{- end }}
                 {{- $publishedPages := where $sectionPages "Draft" "!=" true }}
                 {{- $count := len $publishedPages }}
                 <span class="home-menu-meta">{{ $count }} {{ cond (eq $count 1) "article" "articles" }}</span>
