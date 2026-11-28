@@ -23,7 +23,7 @@ $$
 \text{error and performance checks}.
 $$
 
-## Current progress
+## Thread Two is complete {#current-progress}
 
 - **M1 · One-dimensional variation:** The key smooth-case derivation was completed with hints and corrections, followed by a bilingual stage article: [The One-Dimensional Poisson Equation: From an Energy Functional to a Unique Minimizer](/en/notes/systems/poisson-equation/variation-unique-minimum/).
 - **M2 · One-dimensional discrete structure:** The guided derivation covers centered differences, boundary assembly, positive definiteness, and discrete energy, followed by a bilingual stage article: [The One-Dimensional Poisson Equation: From Centered Differences to Discrete Energy](/en/notes/systems/poisson-equation/centered-difference-discrete-energy/).
@@ -37,3 +37,5 @@ $$
 This is a learning and reproduction thread. Each stage reports only what has actually been derived or checked. Error analysis remains part of the final validation stage.
 
 The earlier [Error Analysis: From Approximation to Reliable Computation](/en/notes/systems/error-analysis/) thread and its Taylor and Softmax material remain available.
+
+After the self-directed rewrite, the next thread puts the solver to work in the pressure projection for incompressible flow. [From Poisson to the Incompressible Navier–Stokes Equations](/en/notes/systems/poisson-to-ns/)

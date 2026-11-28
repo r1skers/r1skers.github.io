@@ -23,7 +23,7 @@ $$
 \text{误差与性能验证}.
 $$
 
-## 当前进度
+## 主线二已完成 {#当前进度}
 
 - **M1 · 一维变分：** 已在提示与纠错下完成光滑版本的关键推导，并发布中英文阶段文章：[一维泊松方程：从能量泛函到唯一最小点](/notes/systems/poisson-equation/variation-unique-minimum/)。
 - **M2 · 一维离散结构：** 已完成中心差分、边界组装、对称正定性与离散能量的引导推导，并发布中英文阶段文章：[一维泊松方程：从中心差分到离散能量](/notes/systems/poisson-equation/centered-difference-discrete-energy/)。
@@ -37,3 +37,5 @@ $$
 这是一条学习与复现路线，阶段性内容只报告已经推导或实际检查过的结果。误差分析仍是末尾验证的重要部分，但不是整条主线的名称。
 
 此前的 [误差分析：从近似到可靠计算](/notes/systems/error-analysis/) 专题及其 Taylor、Softmax 材料继续保留。
+
+自主重写之后，下一条主线把这个求解器用在不可压缩流动的压力投影上。[从泊松方程走向不可压缩 Navier–Stokes](/notes/systems/poisson-to-ns/)

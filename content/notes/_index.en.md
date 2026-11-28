@@ -44,7 +44,7 @@ This thread covers error definitions, sources, propagation, estimation, control,
 </details>
 
 <details class="note-subgroup">
-<summary><strong>Thread Two: Poisson Equation (In Progress)</strong></summary>
+<summary><strong>Thread Two: Poisson Equation (Completed)</strong></summary>
 
 Starting with a one-dimensional energy functional, this thread moves through discrete equations, iterative solvers, and CPU/CUDA implementations before checking the computed result against the original equation. M1–M5 are complete within the guided study and reproduction scope, and the self-directed rewrite after the main thread has also closed: five bilingual stage articles, one bilingual self-directed-rewrite summary, and one Chinese sine-mode experiment article are published, while the rigorous foundations appendix remains under review.
 
@@ -57,6 +57,15 @@ Starting with a one-dimensional energy functional, this thread moves through dis
 - [**Stage 4: CUDA consistency** — From CPU Jacobi to CUDA consistency](/en/notes/systems/poisson-equation/cuda-jacobi-consistency/) — Thread mapping, boundary guards, device-side double buffering, and fixed-count pointwise comparisons.
 - [**Stage 5: Back to the continuous equation** — From error decomposition to computational cost](/en/notes/systems/poisson-equation/validation-error-and-cost/) — Three-grid second-order behavior, a same-step rounding comparison, CPU/GPU accuracy, and same-session cost measurements.
 - [**After the main thread: Self-directed rewrite** — From one Jacobi sweep to NumPy and CUDA](/en/notes/systems/poisson-equation/self-directed-rewrite/) — Rebuilding residual stopping, vectorization, GPU kernels, cross-implementation validation, and synchronized timing from a single update.
+
+</details>
+
+<details class="note-subgroup">
+<summary><strong>Thread Three: From Poisson to Incompressible Navier–Stokes (In Progress)</strong></summary>
+
+Start with the pressure equation in a closed box, then follow how pressure corrects velocity and how advection and viscosity advance the velocity field in time.
+
+- [Thread overview and reading order for the eight studies](/en/notes/systems/poisson-to-ns/)
 
 </details>
 

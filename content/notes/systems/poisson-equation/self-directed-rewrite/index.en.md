@@ -586,3 +586,5 @@ $$
 $$
 
 The final lesson is not that a GPU is always faster. It is a more specific set of three conclusions: correctness must be checked layer by layer against defined references; a stopping rule has both a floating-point floor and a checking cost; and GPU time becomes comparable only after its synchronization boundaries are explicit.
+
+Next, put this solver in a box with four solid walls. Once the gradient of the pressure correction has been applied to the velocity, how much divergence remains? [The next thread begins with the pressure equation in that box.](/en/notes/systems/poisson-to-ns/)
